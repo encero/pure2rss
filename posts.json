@@ -3014,6 +3014,21 @@
   "PublishDate": "2025-02-12T00:00:00Z",
   "Tags": []
  },
+ "https://blog.everpuredata.com/purely-technical/operators-review-of-vast-dase-architecture/": {
+  "PostLink": {
+   "Link": {
+    "Loc": "https://blog.everpuredata.com/purely-technical/operators-review-of-vast-dase-architecture/",
+    "LastMod": "2026-12-15T19:32:06Z"
+   },
+   "Lang": "en",
+   "Category": "purely-technical",
+   "Slug": "operators-review-of-vast-dase-architecture"
+  },
+  "Title": "An Operator’s Review of VAST’S DASE Architecture in Production",
+  "Summary": "",
+  "PublishDate": "2026-12-15T00:00:00Z",
+  "Tags": []
+ },
  "https://blog.everpuredata.com/purely-technical/optimize-your-cloud-storage-bill/": {
   "PostLink": {
    "Link": {
