@@ -2429,6 +2429,21 @@
   "PublishDate": "2020-02-24T00:00:00Z",
   "Tags": []
  },
+ "https://blog.everpuredata.com/purely-technical/kubernetes-storage-challenges-solved-by-px-csi-26-4-0/": {
+  "PostLink": {
+   "Link": {
+    "Loc": "https://blog.everpuredata.com/purely-technical/kubernetes-storage-challenges-solved-by-px-csi-26-4-0/",
+    "LastMod": "2026-12-18T14:00:00Z"
+   },
+   "Lang": "en",
+   "Category": "purely-technical",
+   "Slug": "kubernetes-storage-challenges-solved-by-px-csi-26-4-0"
+  },
+  "Title": "Multiple Kubernetes Storage Challenges Solved by Latest PX-CSI 26.4.0 Release",
+  "Summary": "",
+  "PublishDate": "2026-12-18T00:00:00Z",
+  "Tags": []
+ },
  "https://blog.everpuredata.com/purely-technical/kubernetes-using-vsphere-tanzu-deployment-with-tanzu-and-flasharray/": {
   "PostLink": {
    "Link": {
